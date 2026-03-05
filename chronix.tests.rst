@@ -10,9 +10,7 @@ Submodules
 chronix.tests.test_chrono module
 ================================
 
-TBA
-
-**chronix.tests.test_chrono.test_() -> None**
+**chronix.tests.test_chrono.test_basic_package_smoke()**
 
 
 Module contents

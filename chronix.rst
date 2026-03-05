@@ -10,8 +10,8 @@ Subpackages
     *   `Submodules <chronix.tests#submodules>`_
     *   `chronix.tests.test_chrono module
         <chronix.tests#module-chronix.tests.test_chrono>`_
-        *   `test_()
-            <chronix.tests#chronix.tests.test_chrono.test\_>`_
+        *   `test_basic_package_smoke()
+            <chronix.tests#chronix.tests.test_chrono.test_basic_package_smoke>`_
     *   `Module contents <chronix.tests#module-chronix.tests>`_
 
 Module contents
