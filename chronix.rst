@@ -326,9 +326,10 @@ True)**
         :Return type:
             _te.Self
 
-    **average(*indices: int | None, return_type: Literal['timedelta',
-    'PreciseTimeDelta'] = 'PreciseTimeDelta') -> `PreciseTimeDelta
-    <#chronix.PreciseTimeDelta>`_ | timedelta**
+    **average(*indices: int | None, return_type: Literal['timedelta'])
+    -> timedelta****average(*indices: int | None, return_type:
+    Literal['PreciseTimeDelta']) -> `PreciseTimeDelta
+    <#chronix.PreciseTimeDelta>`_**
 
         Calculates the average time recorded across all ticks and
         tocks.
@@ -369,11 +370,11 @@ True)**
         Returns: str: Estimated time complexity (e.g., “O(N)”,
         “O(N^2)”, etc.).
 
-    **delete(*indices: int | None, return_type: Literal['timedelta',
-    'PreciseTimeDelta', None] = 'PreciseTimeDelta') ->
-    list[`PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ | timedelta]
-    | `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ | timedelta |
-    Self**
+    **delete(*indices: int | None, return_type: Literal['timedelta'])
+    -> list[timedelta] | timedelta****delete(*indices: int | None,
+    return_type: Literal['PreciseTimeDelta']) ->
+    list[`PreciseTimeDelta <#chronix.PreciseTimeDelta>`_] |
+    `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_**
 
         Deletes the timer at the specified indices.
 
@@ -395,11 +396,11 @@ True)**
             timedelta] | `PreciseTimeDelta
             <#chronix.PreciseTimeDelta>`_ | timedelta
 
-    **elapsed(*indices: int | None, return_type: Literal['timedelta',
-    'PreciseTimeDelta', None] = 'PreciseTimeDelta') ->
-    list[`PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ | timedelta]
-    | `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ | timedelta |
-    Self**
+    **elapsed(*indices: int | None, return_type: Literal['timedelta'])
+    -> list[timedelta] | timedelta****elapsed(*indices: int | None,
+    return_type: Literal['PreciseTimeDelta']) ->
+    list[`PreciseTimeDelta <#chronix.PreciseTimeDelta>`_] |
+    `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_**
 
         Records how much time has passed since the start of the timer
         (similar to elapsed).
@@ -423,11 +424,11 @@ True)**
             timedelta] | `PreciseTimeDelta
             <#chronix.PreciseTimeDelta>`_ | timedelta
 
-    **end(*indices: int | None, return_type: Literal['timedelta',
-    'PreciseTimeDelta', None] = 'PreciseTimeDelta') ->
-    list[`PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ | timedelta]
-    | `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ | timedelta |
-    Self**
+    **end(*indices: int | None, return_type: Literal['timedelta']) ->
+    list[timedelta] | timedelta****end(*indices: int | None,
+    return_type: Literal['PreciseTimeDelta']) ->
+    list[`PreciseTimeDelta <#chronix.PreciseTimeDelta>`_] |
+    `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_**
 
         Ends the timer at the specified indices.
 
@@ -486,10 +487,11 @@ True)**
         :Raises:
             **IndexError** – If no timer exists at the given index.
 
-    **get(*indices: int | None, return_type: Literal['timedelta',
-    'PreciseTimeDelta'] = 'PreciseTimeDelta') ->
-    list[`PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ | timedelta]
-    | `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ | timedelta**
+    **get(*indices: int | None, return_type: Literal['timedelta']) ->
+    list[timedelta] | timedelta****get(*indices: int | None,
+    return_type: Literal['PreciseTimeDelta']) ->
+    list[`PreciseTimeDelta <#chronix.PreciseTimeDelta>`_] |
+    `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_**
 
         Retrieves the elapsed time for the specified indices.
 
@@ -548,11 +550,11 @@ True)**
         time. :param kwargs: The keyword arguments for the callback
         function. Defaults to None. :return:
 
-    **lap(*indices: int | None, return_type: Literal['timedelta',
-    'PreciseTimeDelta', None] = 'PreciseTimeDelta') ->
-    list[`PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ | timedelta]
-    | `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ | timedelta |
-    Self**
+    **lap(*indices: int | None, return_type: Literal['timedelta']) ->
+    list[timedelta] | timedelta****lap(*indices: int | None,
+    return_type: Literal['PreciseTimeDelta']) ->
+    list[`PreciseTimeDelta <#chronix.PreciseTimeDelta>`_] |
+    `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_**
 
         Records the time between the last tock and the current tock
         (similar to lap or split time).
@@ -804,11 +806,11 @@ True)**
         :Return type:
             `FlexTimer <#chronix.FlexTimer>`_
 
-    **restart(*indices: int | None, return_type: Literal['timedelta',
-    'PreciseTimeDelta', None] = 'PreciseTimeDelta') ->
-    list[`PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ | timedelta]
-    | `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ | timedelta |
-    Self**
+    **restart(*indices: int | None, return_type: Literal['timedelta'])
+    -> list[timedelta] | timedelta****restart(*indices: int | None,
+    return_type: Literal['PreciseTimeDelta']) ->
+    list[`PreciseTimeDelta <#chronix.PreciseTimeDelta>`_] |
+    `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_**
 
         Restarts an already running timer, skipping the whole .stop()
         .get_readable() .delete() boilerplate.
@@ -1064,9 +1066,10 @@ True)**
         This method retrieves the current system time and returns it
         in “HH:MM:SS” format. :return: The current system time.
 
-    **tally(*indices: int | None, return_type: Literal['timedelta',
-    'PreciseTimeDelta'] = 'PreciseTimeDelta') -> `PreciseTimeDelta
-    <#chronix.PreciseTimeDelta>`_ | timedelta**
+    **tally(*indices: int | None, return_type: Literal['timedelta'])
+    -> timedelta****tally(*indices: int | None, return_type:
+    Literal['PreciseTimeDelta']) -> `PreciseTimeDelta
+    <#chronix.PreciseTimeDelta>`_**
 
         Returns the total time recorded across all ticks and tocks.
 
@@ -1086,9 +1089,11 @@ True)**
             `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ |
             timedelta
 
-    **classmethod test_delay(amount: int | float = 0, return_type:
-    Literal['timedelta', 'PreciseTimeDelta'] = 'PreciseTimeDelta') ->
-    `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ | timedelta**
+    **classmethod test_delay(amount: int | float, return_type:
+    Literal['timedelta']) -> timedelta****classmethod
+    test_delay(amount: int | float, return_type:
+    Literal['PreciseTimeDelta']) -> `PreciseTimeDelta
+    <#chronix.PreciseTimeDelta>`_**
 
         Tests a delay of a specified amount of time and returns the
         elapsed time.
@@ -1108,10 +1113,11 @@ True)**
             `PreciseTimeDelta <#chronix.PreciseTimeDelta>`_ |
             timedelta
 
-    **classmethod test_delay_ms(amount_ms: int | float = 0,
-    return_type: Literal['timedelta', 'PreciseTimeDelta'] =
-    'PreciseTimeDelta') -> `PreciseTimeDelta
-    <#chronix.PreciseTimeDelta>`_ | timedelta**
+    **classmethod test_delay_ms(amount_ms: int | float, return_type:
+    Literal['timedelta']) -> timedelta****classmethod
+    test_delay_ms(amount_ms: int | float, return_type:
+    Literal['PreciseTimeDelta']) -> `PreciseTimeDelta
+    <#chronix.PreciseTimeDelta>`_**
 
         Tests a delay of a specified amount of time in milliseconds
         and returns the elapsed time.
